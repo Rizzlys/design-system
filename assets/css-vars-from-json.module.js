@@ -1,0 +1,1 @@
+function t(t){return e("","string"==typeof t?JSON.parse(t):t)}function e(t,r){var f="";return Object.entries(r).forEach(function(r){var o=r[0],u=r[1];f+="object"==typeof u?e(""+n(t,o),u):"\"--"+n(t,o)+"\": \""+u+"\","}),f}function n(t,e){return t?"__default"===e?t:t+"-"+e:e}export default t;
